@@ -4,7 +4,16 @@ Welcome to the SOEN341 wiki!
 
 | Date of Meeting | Duration | Meeting Minutes |
 | ------------- | ------------- | ------------- |
-| January 30 2021 | 1 Hour | -Voted on which languages to use, still need to decide between two choices for languages:<br />&nbsp;&nbsp;&nbsp;1.flask/python/JS/mysql<br />&nbsp;&nbsp;&nbsp;2.React / JS / mysql<br />-Give everyone access / read and write privileges for the repo<br />-Everyone needs to add their names and github username to the readme<br />-The core features we've decided on are liking pictures, following people, creating an account, timeline, posting pictures<br />branch naming conventions:<br />&nbsp;&nbsp;&nbsp;1. for features: feat/new-feature-being-added<br />&nbsp;&nbsp;&nbsp;2. for bugs: bug/this-bug-is-happening<br />&nbsp;&nbsp;&nbsp;3. same logic for other labels    |
+| January 30 2021 | 1 Hour | - Voted on which languages to use, still need to decide between two choices for languages:<br />&nbsp;&nbsp;&nbsp;
+1.flask/python/JS/mysql<br />&nbsp;&nbsp;&nbsp;
+2.React / JS / mysql<br />
+- Give everyone access / read and write privileges for the repo<br />
+- Everyone needs to add their names and github username to the readme<br />
+- The core features we've decided on are liking pictures, following people, creating an account, timeline, posting pictures<br />
+- Branch naming conventions:<br />&nbsp;&nbsp;&nbsp;
+1. for features: feat/new-feature-being-added<br />&nbsp;&nbsp;&nbsp;
+2. for bugs: bug/this-bug-is-happening<br />&nbsp;&nbsp;&nbsp;
+3. same logic for other labels    |
 | Content Cell  | Content Cell | Content Cell  |
 | Content Cell  | Content Cell | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
