@@ -1,5 +1,3 @@
-Welcome to the SOEN341 wiki!
-
 # Meeting minutes
 
 | Date of Meeting | Duration | Meeting Minutes |
