@@ -4,11 +4,7 @@ Welcome to the SOEN341 wiki!
 
 | Date of Meeting | Duration | Meeting Minutes |
 | ------------- | ------------- | ------------- |
-| January 30 2021 | 1 Hour | -as
--as
--as
--as
--as  |
+| January 30 2021 | 1 Hour | -this  -this  -this   |
 | Content Cell  | Content Cell | Content Cell  |
 | Content Cell  | Content Cell | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
