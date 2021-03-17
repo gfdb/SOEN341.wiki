@@ -6,5 +6,5 @@
 | February 14 2021  | 2.25 Hours | - Adding stories for core features (Liking Posts, Following Etc.)<br />-Creating a story point system<br />-Assigning group members to story point tasks<br />-Project visualization<br />-Additional feature story points added<br />-Reorganized Story points, their labels and their priority|
 | February 16 2021  | 1 Hour | - Working on basic structure of website<br/>-Reorganization of issues |
 | February 23rd  | 1 Hour  | - Agreed upon story point for stories based off experience of work done in 2nd sprint <br/> - Review of stories completed during sprint (Reviewing progress and closing tasks and stories) |
-| Content Cell  | Content Cell  | Content Cell  |
+| March 14 2021  | 1.5 Hour  | - organization of block diagram <br/> - deciding on next user story <br/> - distribution of tasks <br/> - review of code quality  <br/> - review of tests |
 | Content Cell  | Content Cell  | Content Cell  |
