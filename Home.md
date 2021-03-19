@@ -7,4 +7,4 @@
 | February 16 2021  | 1 Hour | - Working on basic structure of website<br/>-Reorganization of issues |
 | February 23rd  | 1 Hour  | - Agreed upon story point for stories based off experience of work done in 2nd sprint <br/> - Review of stories completed during sprint (Reviewing progress and closing tasks and stories) |
 | March 14 2021  | 1.5 Hours  | - organization of block diagram <br/> - deciding on next user story <br/> - distribution of tasks <br/> - review of code quality  <br/> - review of tests |
-| March 16th 2021  | 1.5 Hours  | -Resolving merge conflicts -Deciding final tasks for next sprint-Review of code-Further review of tests -Review of block diagram  |
+| March 16th 2021  | 1.5 Hours  | -Resolving merge conflicts <br/> -Deciding final tasks for next sprint <br/> -Review of code <br/> -Further review of tests <br/> -Review of block diagram  |
